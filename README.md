@@ -1,4 +1,4 @@
-# POSHAAQ.AI — Complete Project
+# POSHAAQ.AI
 
 AI-powered virtual fashion try-on platform. Full-stack: FastAPI backend + Next.js 14 frontend.
 
