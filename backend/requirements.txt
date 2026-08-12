@@ -1,0 +1,60 @@
+# ── Web framework ─────────────────────────────────────────────────────────────
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+python-multipart==0.0.9
+httpx==0.27.0
+
+# ── Config ────────────────────────────────────────────────────────────────────
+pydantic==2.7.1
+pydantic-settings==2.3.4
+
+# ── AI / ML ───────────────────────────────────────────────────────────────────
+gradio-client==0.17.0
+huggingface-hub==0.23.2
+groq==0.9.0
+replicate==0.29.0
+
+# ── Computer vision ───────────────────────────────────────────────────────────
+mediapipe==0.10.14
+opencv-python-headless==4.9.0.80
+Pillow==10.3.0
+
+# ── Background removal ────────────────────────────────────────────────────────
+rembg==2.0.56
+
+# ── 3D / SMPL-X ───────────────────────────────────────────────────────────────
+numpy==1.26.4
+smplx==0.1.28
+
+# ── PyTorch (CPU build — rembg + MediaPipe work without GPU) ─────────────────
+torch==2.3.0
+torchvision==0.18.0
+
+# ── Auth ──────────────────────────────────────────────────────────────────────
+PyJWT==2.8.0
+cryptography==42.0.8
+
+# ── Database ──────────────────────────────────────────────────────────────────
+supabase==2.4.3
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+python-dotenv==1.0.1
+aiofiles==23.2.1
+tenacity==8.3.0
+
+# ── Dev / testing ─────────────────────────────────────────────────────────────
+pytest==8.2.0
+pytest-asyncio==0.23.7
+
+# ── Multi-source dataset seeder ───────────────────────────────────────────────
+# Already in core: httpx, Pillow, supabase, python-dotenv
+# datasets library for streaming mode (optional — seeder uses REST API primarily)
+datasets==2.21.0          # pip install datasets  (optional, for streaming mode)
+huggingface-hub==0.23.2   # already present — listed again for clarity
+
+# ── Agentic AI / Semantic Search / Quality Scoring ────────────────────────────
+sentence-transformers==3.0.1   # embedding model for semantic search (all-MiniLM-L6-v2, ~80MB, CPU)
+nudenet==3.4.2                  # content moderation (used by services/moderation_service.py)
+
+# ── Clerk webhook signature verification ──────────────────────────────────────
+svix==1.21.0

@@ -1,0 +1,32 @@
+﻿# Environment secrets — NEVER commit these
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env.local
+
+# Python virtual environment (adjust path if yours differs)
+venv/
+backend/venv/
+**/venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# Node
+frontend/node_modules/
+frontend/.next/
+frontend/npm-debug.log*
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Test/build artifacts
+backend/quality_test_results/
+backend/data/kaggle/
+backend/.pytest_cache/
